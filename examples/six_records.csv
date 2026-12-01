@@ -1,0 +1,7 @@
+record_id,score_a,score_b,positive,eligible
+P,1,5,1,0
+a,3,6,0,1
+b,4,1,0,1
+c,6,4,0,1
+x,2,2,0,0
+y,5,3,0,0

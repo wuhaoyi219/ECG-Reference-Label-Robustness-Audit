@@ -1,0 +1,5 @@
+# Dependencies for the complete source checkout, including benchmark comparisons and tests.
+numpy>=1.26.4,<3
+scipy>=1.14.1,<2
+scikit-learn>=1.5.2,<2
+psutil>=6.1.1,<8

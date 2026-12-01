@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software by author, title and version. Cite the accompanying manuscript separately when its publication metadata are available."
+type: software
+title: ECG-Reference-Audit
+version: "1.0.0-rc.1"
+authors:
+  - family-names: Wu
+    given-names: Haoyi
+    orcid: "https://orcid.org/0009-0005-3103-5286"
+abstract: "A finite-cohort audit of the minimum number of eligible reference-label additions that can reverse a paired average-precision comparison."
+keywords:
+  - average precision
+  - reference labels
+  - electrocardiography
+  - reproducibility
+  - branch and bound

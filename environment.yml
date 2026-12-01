@@ -1,0 +1,12 @@
+name: ecg-reference-audit
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - numpy=1.26.4
+  - scipy=1.14.1
+  - scikit-learn=1.5.2
+  - psutil=6.1.1
+  - pip:
+      - .

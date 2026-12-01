@@ -1,0 +1,34 @@
+{
+  "K": [
+    20,
+    50,
+    100,
+    250,
+    500,
+    1000
+  ],
+  "replicates": 20,
+  "n_records": "4K",
+  "seed": "SeedSequence([20261201,K,profile,replicate]); same case for both margins and every method",
+  "margins": [
+    0,
+    0.005
+  ],
+  "profiles": [
+    "Gaussian: baseline prevalence 0.10, generating candidate latent correlation 0.20, no score rounding; A/B candidate location shifts +1.1/-0.2",
+    "Student t(4): prevalence 0.20, generating mixing coefficient 0.75, scores rounded to halves; candidate shifts +0.1/+0.4",
+    "signed lognormal centered by its mean: prevalence 0.30, generating mixing coefficient -0.35, discretization to integers; candidate shifts +0.55/+0.05"
+  ],
+  "core_location_A_B": [
+    0.45,
+    0.85
+  ],
+  "budget_seconds_per_method": 2.0,
+  "specialized_nodes_per_cardinality": 1500,
+  "random_permutations": 32,
+  "comparison": "four warmed single-thread methods; eight concurrent worker lanes; identical wall cap per call, including construction, excluding input generation, cross-check and interpreter startup; retain any timeouts as unresolved",
+  "memory": "external working-set samples during job, plus pre-solve resident baseline. Windows reports MiB; sampled maximum can miss short allocations; aggregate time for cap hits is censored.",
+  "truth": "K=20, exhaustive exact rational enumeration of 2^20 masks per distinct case; no oracle supplied to solver or heuristics",
+  "counts": "only outward integer certificate or independent exhaustive oracle proves minimum/impossibility; HiGHS numerical status separate; all reported incumbents rescored exactly; heuristics only provide feasible upper bounds",
+  "reporting": "stratify size, profile, margin and method; use per-method totals at each K and capped-time medians including timeouts; no hardware-independent complexity claim"
+}
